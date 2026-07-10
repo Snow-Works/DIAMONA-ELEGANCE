@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diamona Elegance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+   <div class="logo wordmark"><span class="accent">DI</span>AMONA ELEGANCE</div>
+  <div class="nav-links">
+    <a href="#collection">Collection</a>
+    <a href="#house">The House</a>
+    <a href="#journal">Journal</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+
+
+<section class="hero" style="padding:0;">
+  <svg class="hero-facets" viewBox="0 0 1440 900" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <polyline points="0,650 260,720 480,610 760,700 1020,590 1260,680 1440,600"
+      fill="none" stroke="#1B1FE0" stroke-width="1" opacity="0.35"/>
+    <polyline points="0,200 220,140 460,230 700,120 960,210 1200,110 1440,190"
+      fill="none" stroke="#17B4FF" stroke-width="1" opacity="0.25"/>
+  </svg>
+
+
+  <div class="hero-eyebrow">Est. Precision &nbsp;—&nbsp; Cut in Silence</div>
+  <h1 class="wordmark"><span class="accent">DI</span>AMONA ELEGANCE</h1>
+  <p class="hero-sub">Garments faceted like stone — every seam a deliberate cut, every silhouette catching light differently as you move.</p>
+  <div class="hero-cta"><a href="#collection" class="btn">Enter the Collection</a></div>
+  <div class="scroll-cue"><span>Scroll</span><span class="line"></span></div>
+
+
+</section>
+
+<!-- BRAND PATTERN BAND -->
+
+<svg class="pattern-band" viewBox="0 0 480 90" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="diamondFacets" width="80" height="90" patternUnits="userSpaceOnUse">
+      <rect width="80" height="90" fill="#17B4FF"/>
+      <polygon points="0,0 40,45 0,90" fill="#1B1FE0"/>
+      <polygon points="40,45 80,0 80,90" fill="#1B1FE0"/>
+      <polygon points="20,0 60,0 40,45" fill="#0C0C0F" opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="90" fill="url(#diamondFacets)"/>
+</svg>
+
+<!-- COLLECTION  SECTION-->
+
+<section id="collection">
+
+  <div class="grid">
+    <div class="card reveal">
+      <div class="card-image"><div class="swatch swatch-1"></div></div>
+      <div class="card-info">
+        <h3>The Structured Coat</h3>
+        <span>₦185,000</span>
+      </div>
+    </div>
+
+    <div class="card reveal">
+      <div class="card-image"><div class="swatch swatch-2"></div></div>
+      <div class="card-info">
+        <h3>The Silk Column Dress</h3>
+        <span>₦142,000</span>
+      </div>
+    </div>
+
+    <div class="card reveal">
+      <div class="card-image"><div class="swatch swatch-3"></div></div>
+      <div class="card-info">
+        <h3>The Tailored Trouser</h3>
+        <span>₦96,000</span>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="collection-footer reveal">
+    <a href="#" class="btn" style="border-color: var(--void); color: var(--void);">View Full Collection</a>
+  </div>
+
+</section>
+
+<!-- FACET DIVIDER SECTION -->
+
+<svg class="facet-divider" viewBox="0 0 1440 40" preserveAspectRatio="none">
+  <polyline points="0,20 180,32 360,8 540,28 720,4 900,26 1080,10 1260,30 1440,20" />
+</svg>
+
+<!-- STORY SECTION -->
+<section id="house" style="padding:0;">
+
+  <div class="story">
+    <div class="story-visual">
+      <svg class="story-facet" viewBox="0 0 700 560" preserveAspectRatio="none">
+        <polyline points="0,120 140,180 320,90 480,220 700,140" fill="none" stroke="#1B1FE0" stroke-width="1" opacity="0.5"/>
+        <polyline points="0,400 180,340 380,460 560,360 700,420" fill="none" stroke="#1B1FE0" stroke-width="1" opacity="0.3"/>
+        <polyline points="60,0 60,560" fill="none" stroke="#1B1FE0" stroke-width="0.5" opacity="0.15"/>
+      </svg>
+    </div>
+
+    <div class="story-copy reveal">
+      <div class="eyebrow">The House</div>
+      <h2 class="serif">Cut like a stone,<br>worn like second skin.</h2>
+      <p>Diamona Elegance began with a simple obsession: the way a diamond takes one material and, through precise angles, gives it many faces of light.</p>
+      <p>We apply the same discipline to cloth — pattern-cut in small batches, finished by hand, built to hold its shape long after trend has moved on.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter reveal">
+  <h2 class="serif">Join the List</h2>
+  <p>First access to new cuts, before they reach the floor.</p>
+  <form class="signup-form" onsubmit="event.preventDefault(); this.querySelector('input').placeholder='Welcome in.'; this.querySelector('input').value='';">
+    <input type="email" placeholder="Your email address" required>
+    <button type="submit">Subscribe</button>
+  </form>
+</section>
+
+
+
+
+
+
+<!-- FOOTER     SECTION. -->
+<footer id="contact">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="wordmark"><span class="accent">DI</span>AMONA ELEGANCE</div>
+      <p>Precision-cut ready-to-wear.<br>Awka &amp; Lagos, Nigeria.</p>
+    </div>
+
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <a href="#">Coats</a>
+        <a href="#">Dresses</a>
+        <a href="#">Trousers</a>
+        <a href="#">Accessories</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>House</h4>
+        <a href="#">Our Story</a>
+        <a href="#">Journal</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <a href="#">Awka — Don Greg Park &amp; Plaza, Ifite Awka</a>
+        <a href="#">Lagos — Coming Soon</a>
+        <a href="mailto:diamonaelegance@gmail.com">diamonaelegance@gmail.com</a>
+        <a href="https://wa.me/2347061712651" target="_blank" rel="noopener">WhatsApp: 0706 171 2651</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Follow</h4>
+        <a href="https://instagram.com/diamonaelegance" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://tiktok.com/@diamonaelegance" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://snapchat.com/add/diamonaelegance" target="_blank" rel="noopener">Snapchat</a>
+      </div>
+    </div>
+
+  </div>
+
+
+  <div class="footer-bottom">
+
+    <span>©️ 2026 Diamona Elegance. All rights reserved. RC 3768851.</span>
+    <span>Designed with precision.</span>
+  </div>
+
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
